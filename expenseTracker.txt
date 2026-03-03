@@ -1,0 +1,17 @@
+erations:
+
+➕ Add expense
+
+📄 View expenses
+
+✏️ Edit expense
+
+❌ Delete expense
+
+Fields:
+
+Amount
+
+Category
+
+Date
